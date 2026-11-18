@@ -25,3 +25,7 @@ The package contributes a Pi extension via `package.json#pi.extensions` and expe
 ## Runtime
 
 The extension talks to the installed `toolflow` binary over MCP stdio. In this workspace, install it from `nixpkg-toolflow-mcp` with Nix or include it in a devenv environment.
+
+## Development
+
+From this repository root, enter the shared Home environment with `devenv shell`, then run `bun install --frozen-lockfile` and `bun run check`.
