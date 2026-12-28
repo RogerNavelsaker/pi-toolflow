@@ -1,2 +1,5 @@
-include = ["/workspace/common/main"]
+include = ["/workspace/common/main", "hub.typescript"]
 packages = ["nx.curl"]
+
+[envs]
+hub = "github:RogerNavelsaker/denhub"
